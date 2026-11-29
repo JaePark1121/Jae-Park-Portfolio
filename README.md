@@ -22,9 +22,7 @@ Internship Projects (QiMeta, Summer 2025):
     Implemented summary caching and token usage optimization to reduce latency
     
     Used pdfplumber, Assistant v2 File Search API, and streaming Assistant Runs for interactive follow-up Q&A
-    
-    View project on GitHub: https://github.com/JaePark1121/Article_Summary-Automated-MCQ
-    
+
     
     2. Diagram Generator Tool
     
@@ -42,7 +40,7 @@ Internship Projects (QiMeta, Summer 2025):
     
     Technical highlights: Django backend, OpenAI Assistant v2, Claude API refinement, SVG rendering, and streaming feedback
     
-    View project on GitHub: https://github.com/JaePark1121/diagram_generator
+    *Due to confidentiality of the codes, I cannot share the repo of the implemented codes.
 
 
 
@@ -58,7 +56,7 @@ Ensured mobile-first responsive design and basic accessibility
 
 Contributed to copy editing and content structuring of key pages such as "MOMSologue" and "Turkey Drive"
 
-View project on GitHub: https://github.com/jae1121/moms-website
+View project on GitHub: https://github.com/JaePark1121/MOMS-Website
 
 
 
